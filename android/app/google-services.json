@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979147251609",
+    "project_id": "ak-assistant-8b326",
+    "storage_bucket": "ak-assistant-8b326.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979147251609:android:a581161ad36b8398093d08",
+        "android_client_info": {
+          "package_name": "com.example.ak_assistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcmbCzT6wR_93BiKT0yJGDh5wwPBjkNcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
